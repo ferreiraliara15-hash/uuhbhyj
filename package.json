@@ -1,0 +1,17 @@
+
+{
+  "name": "lia-ai",
+  "version": "1.0.0",
+  "description": "LIA AI - Estúdio de Geração de Imagem e Vídeo",
+  "main": "index.tsx",
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.11.0",
+    "@google/genai": "^1.34.0"
+  },
+  "scripts": {
+    "start": "serve .",
+    "build": "echo 'No build step needed for direct ESM importmap setup'"
+  }
+}

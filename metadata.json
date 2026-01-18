@@ -1,0 +1,8 @@
+{
+  "name": "LIA AI",
+  "description": "Uma plataforma moderna e minimalista para criação de imagens e vídeos usando inteligência artificial de última geração.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
